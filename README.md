@@ -402,6 +402,7 @@ _Contributions welcome_
   - [Reddit — Query Autocomplete from LLMs](https://www.reddit.com/r/RedditEng/comments/1loewqg/query_autocomplete_from_llms/)
   - [Medium – Building a ChatGPT Plugin for Medium](https://medium.engineering/building-a-chatgpt-plugin-for-medium-6813b59e4b24)
   - [Liveblocks — Building an AI copilot inside your Tiptap text editor](https://liveblocks.io/blog/building-an-ai-copilot-inside-your-tiptap-text-editor)
+  - [ai-cloud-status-monitor-mcp](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Zero-key MCP server for checking live operational status across AI and LLM API providers.
 
 ### Internationalization (i18n) / Localization (l10n)
 
